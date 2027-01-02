@@ -18,6 +18,8 @@
     "advancement.colossalchests.diamond.desc": "Stvoř diamantovou kolosální truhlu",
     "advancement.colossalchests.obsidian": "Obsidiánová kolosální truhla",
     "advancement.colossalchests.obsidian.desc": "Stvoř obsidiánovou kolosální truhlu",
+    "advancement.colossalchests.netherite": "Netheritová kolosální truhla",
+    "advancement.colossalchests.netherite.desc": "Stvoř netheritovou kolosální truhlu",
     "advancement.colossalchests.uncolossal": "Nejkolosálnější ze všech!",
     "advancement.colossalchests.uncolossal.desc": "Získej unkolosální truhlu",
     "advancement.colossalchests.large.wood": "Skvělá dřevená kolosální truhla",
@@ -34,6 +36,8 @@
     "advancement.colossalchests.large.diamond.desc": "Vytvoř diamantovou kolosální truhlu o velikosti alespoň 10x10x10",
     "advancement.colossalchests.large.obsidian": "Skvělá obsidiánová kolosální truhla",
     "advancement.colossalchests.large.obsidian.desc": "Vytvo obsidiánovou kolosální truhlu o velikosti alespoň 10x10x10",
+    "advancement.colossalchests.large.netherite": "Skvělá netheritová kolosální truhla",
+    "advancement.colossalchests.large.netherite.desc": "Vytvoř netheritovou kolosální truhlu o velikosti alespoň 10x10x10",
     "block.colossalchests.colossal_chest": "Jádro kolosální truhly",
     "block.colossalchests.colossal_chest.info": "Je potřeba jedno jádro pro vytvoření Kolosální truhly",
     "block.colossalchests.chest_wall": "Stěna kolosální truhly",
@@ -53,9 +57,11 @@
     "material.colossalchests.gold": "Zlatá",
     "material.colossalchests.diamond": "Diamantová",
     "material.colossalchests.obsidian": "Obsidánová",
+    "material.colossalchests.netherite": "Netherit",
     "multiblock.colossalchests.error.prefix": "ColossalChests",
     "multiblock.colossalchests.error.prefix.info": "Chyba multiblokové struktury \"Kolosální truhla\"",
     "multiblock.colossalchests.error.unexpected": "Neočekávaná chyba struktury \"Kolosální truhla\".",
     "multiblock.colossalchests.error.material": "Nalezen blok materiálu %s v %s, zatímco %s byl očekáván.",
-    "multiblock.colossalchests.error.upgrade": "Nedostatek předmětů pro vylepšení této truhly, potřebuješ %s jader, %s rozhraní a %s stěn alespoň z materiálu %s."
+    "multiblock.colossalchests.error.upgrade": "Nedostatek předmětů pro vylepšení této truhly, potřebuješ %s jader, %s rozhraní a %s stěn alespoň z materiálu %s.",
+    "multiblock.colossalchests.error.upgradeLimit": "Tuto truhlu už nelze víc transformovat."
 }
